@@ -1,5 +1,3 @@
-# Quant-journey
-Learning Python 
 # Quant Journey 🚀
 Learning Python with a focus on finance and quantitative analysis.
 
